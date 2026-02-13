@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRATYUSH NANDAN — Portfolio</title>
+  <meta name="description" content="Portfolio of PRATYUSH NANDAN - ECE student">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <!-- Enable smooth scrolling in modern browsers -->
+  <style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+  <!-- Site header / navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">PN</a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section with intro -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Hello — I am</p>
+          <h1>PRATYUSH NANDAN</h1>
+          <p class="sub">ECE Student • Passionate about coding and problem solving</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#contact">Contact Me</a>
+            <a class="btn ghost" href="mailto:pratyushnandan60@gmail.com">Email</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- A simple profile card — replace avatar if you have one -->
+          <div class="card profile-card">
+            <div class="avatar">PN</div>
+            <h3>PRATYUSH NANDAN</h3>
+            <p>NIT PATNA — ECE</p>
+            <ul class="meta-list">
+              <li><strong>Roll:</strong> 23</li>
+              <li><strong>Email:</strong> pratyushnandan60@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <!-- Brief bio using the provided details -->
+        <p>
+          I'm PRATYUSH NANDAN, an Electronics and Communication (ECE) student at NIT PATNA (Roll No. 23).
+          I enjoy solving problems using code and building small, useful web projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills grid -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <!-- Cards for each skill. Edit these to add more skills. -->
+        <div class="skills-grid">
+          <div class="card skill-card">CODING</div>
+          <!-- Example placeholders you can duplicate: -->
+          <div class="card skill-card">Problem Solving</div>
+          <div class="card skill-card">Algorithms</div>
+          <div class="card skill-card">Data Structures</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Contact</h2>
+          <p>Feel free to reach out — I typically respond via email.</p>
+          <p><strong>Email:</strong> pratyushnandan60@gmail.com</p>
+          <p><strong>College:</strong> NIT PATNA</p>
+        </div>
+
+        <form id="contactForm" class="contact-form" aria-label="Contact form">
+          <!-- Simple contact form — handled by JavaScript to open an email client -->
+          <label for="name">Your name</label>
+          <input id="name" name="name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn primary">Send Email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© PRATYUSH NANDAN • NIT PATNA • <span id="year"></span></p>
+      <div class="socials">
+        <!-- Add your GitHub / LinkedIn links here when available -->
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
